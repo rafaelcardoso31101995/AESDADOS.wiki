@@ -10,3 +10,6 @@ Exercícios Recursividade 26,27,30 para dia 25.
 Exercícios Pilha - Exercício da palindrome - http://algesd.blogspot.com.br/
 
 Exercício - 2 para dia 02.
+
+Exercício - 15,16 e 17 para 16/05
+
